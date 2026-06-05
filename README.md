@@ -2,7 +2,7 @@
 
 **Demo interattiva del portale P2P, Dogana Import e Supply Chain** per Omnia Components S.r.l.
 
-🔗 **Live demo:** [XXX](XXX)
+🔗 **Live demo:** https://federicotempella.github.io/P2P-Logistic/omnia_platform_36.html
 
 ---
 
